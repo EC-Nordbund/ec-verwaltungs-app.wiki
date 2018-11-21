@@ -3,7 +3,7 @@
 Hinter den Punkten in [] steht die Version in der das gefixt sein wird. (geplant)
 
 ## Große Funktionen
-1.	FZ-Antrag + UserInfos nicht über basti31415@gmail.com senden. [unabhänig]
+1.	FZ-Antrag + UserInfos nicht über ...@gmail.com senden. [unabhänig]
 2.	Anmeldung editieren [1.2.0]
 3.	TN-Listen generieren [1.3.0]
 4.	Duplikate erkennen + zusammenführen (erstmal nur für Personen) [1.4.0]
