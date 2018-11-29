@@ -4,13 +4,13 @@ Hinter den Punkten in [] steht die Version in der das gefixt sein wird. (geplant
 
 ## Große Funktionen
 1.	FZ-Antrag + UserInfos nicht über ...@gmail.com senden. [unabhänig]
+5.	Serienbriefe (was wir früher in Access hatten) [1.1.2] (bereits implementiert.)
 2.	Anmeldung editieren [1.2.0]
+6.	Briefe (baut auf Serienbriefe auf) [1.3.0]
 3.	TN-Listen generieren [1.3.0]
 4.	Duplikate erkennen + zusammenführen (erstmal nur für Personen) [1.4.0]
-5.	Serienbriefe (was wir früher in Access hatten) [1.5.0]
-6.	Briefe (baut auf Serienbriefe auf) [1.6.0]
-7.	Duplikate erkennen + zusammenführen (für Adressen) [1.7.0]
-8.	Veranstaltungen editieren [1.8.0]
+7.	Duplikate erkennen + zusammenführen (für Adressen) [1.5.0]
+8.	Veranstaltungen editieren [1.6.0]
 
 ## Kleine Funktionen
 *	Möglichkeit eine Karte bei Adressen anzuzeigen
