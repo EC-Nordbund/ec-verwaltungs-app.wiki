@@ -4,7 +4,6 @@ Hinter den Punkten in [] steht die Version in der das gefixt sein wird. (geplant
 
 ## Große Funktionen
 1.	FZ-Antrag + UserInfos nicht über ...@gmail.com senden. [unabhänig]
-5.	Serienbriefe (was wir früher in Access hatten) [1.1.2] (bereits implementiert.)
 2.	Anmeldung editieren [1.2.0]
 6.	Briefe (baut auf Serienbriefe auf) [1.3.0]
 3.	TN-Listen generieren [1.3.0]
@@ -21,5 +20,7 @@ Hinter den Punkten in [] steht die Version in der das gefixt sein wird. (geplant
 *	App soll bei Systemstart je nach Einstellung automatisch gestartet werden
 
 ## Bugs
-*	Schwimmen [1.1.1]
 *	Manueller FZ-Antrag scheint nicht zu gehen… [unabhänig]
+
+## Erledigte große
+1.	Serienbriefe (was wir früher in Access hatten) [1.1.2] (bereits implementiert.)
